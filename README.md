@@ -64,4 +64,4 @@ Attention visualization confirms the model attends to emotionally charged terms 
 
 ---
 
-*Benson Moses Palaparthi — AI + Python Engineer*
+*Benson P — AI + Python Engineer*
